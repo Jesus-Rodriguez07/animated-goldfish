@@ -1,0 +1,20 @@
+.rutas h3 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    margin-left: 30px;
+}
+
+.rutas ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.rutas li {
+    position: relative;
+    padding-left: 30px;
+    padding-bottom: 25px;
+    font-size: 14px;
+    color: #333;
+    margin-left: 30px;
+}

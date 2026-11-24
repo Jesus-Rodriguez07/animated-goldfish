@@ -1,0 +1,42 @@
+.seleccionarTrolley{
+    background-color: #F8F8F8;
+    padding: 25px 15px;
+}
+.seleccionarTrolley h3{
+    font-size: 21px;
+    margin: 0;
+    margin-left: 15px ;
+    margin-bottom: 15px;
+}
+.opciones{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.trolley{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 20px;
+
+    background-color: white;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+}
+.trolley h3 {
+    margin: 0;
+    font-size: 16px;
+}
+.trolley img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+.seleccionado{
+    border: 2px solid #37724D;
+    background-color: #D5E9DA;
+}

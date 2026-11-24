@@ -1,0 +1,49 @@
+.estadoServicio {
+    margin: 0 20px;
+    margin-top: 20px;
+    background-color: #E4EEE6;
+    padding:0 10px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.estado {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 25px;
+}
+
+.estado p {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* En servicio */
+.activo {
+    background-color: #C5ECCF;
+    color: #168447;
+}
+
+/* Interrumpido */
+.interrumpido {
+    background-color: #fff4df;
+    color: #a66b00;
+}
+
+/* No disponible */
+.noDisponible {
+    background-color: #fdeaea;
+    color: #bd3333;
+}
+
+/* Indicador */
+.indicador {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: currentColor;
+}

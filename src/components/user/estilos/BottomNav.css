@@ -1,0 +1,55 @@
+
+.nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 100%;
+    max-width: 480px;
+    height: 60px;
+    box-sizing: border-box;
+
+    background-color: white;
+    padding: 5px 10px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.Button {
+    all: unset;
+    box-sizing: border-box;
+
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+    width: 33.333%;
+    height: 100%;
+}
+
+.Button img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.Button p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.Button.selected {
+    color: #3a6755;
+    border-bottom: 2px solid #3a6755;
+}

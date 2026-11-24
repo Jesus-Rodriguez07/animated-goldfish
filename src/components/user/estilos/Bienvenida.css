@@ -1,0 +1,29 @@
+.banner{
+    padding: 10px;
+    border-top: 5px solid #397754;
+    background: linear-gradient(to right, #3A6553 40%, transparent 100%), url("../../../assets/imagenes/RUM.jpg");
+    background-size: cover;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+.banner h3{
+    color: white;
+    background-color: #448A65;
+    font-size: 15px;
+    padding: 5px;
+    width: 164px;
+    border-radius: 10px;
+}
+.banner h1{
+    color: white;
+    margin: 0;
+    
+}
+.banner p{
+    color: white;
+    width: 224px;
+}
+.textoBold{
+    color: #9AE4AE;
+    font-size: 40px;
+}
