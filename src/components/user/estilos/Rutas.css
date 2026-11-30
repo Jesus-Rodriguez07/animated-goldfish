@@ -1,20 +1,58 @@
+
+.rutas {
+    margin: 20px;
+}
+
 .rutas h3 {
-    font-size: 18px;
-    margin-bottom: 25px;
-    margin-left: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #18583D;
+    font-size: 25px;
 }
 
 .rutas ul {
     list-style: none;
     padding: 0;
     margin: 0;
+    margin-left: 30px;
+    position: relative;
 }
 
+/* Cada parada */
 .rutas li {
     position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 55px;
     padding-left: 30px;
-    padding-bottom: 25px;
-    font-size: 14px;
+    font-size: 15px;
     color: #333;
-    margin-left: 30px;
+}
+
+/* Punto de cada parada */
+.rutas li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #3A6755;
+    z-index: 1;
+}
+
+/* Línea que conecta las paradas */
+.rutas li::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    width: 2px;
+    height: 100%;
+    background-color: #3A6755;
+}
+
+/* El último punto no necesita línea debajo */
+.rutas li:last-child::after {
+    display: none;
 }

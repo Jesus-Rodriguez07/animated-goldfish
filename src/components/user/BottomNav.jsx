@@ -11,15 +11,11 @@ function BottomNav() {
   return (
     <nav className="nav">
 
-      <NavLink
-        to="/"
-        end
-        className={({ isActive }) =>
-          isActive ? "Button selected" : "Button"
-        }
-      >
-        <img src={Home} alt="Inicio" />
-        <p>Inicio</p>
+      <NavLink to="/home" end className={({ isActive }) => isActive ? "Button selected" : "Button"}>
+
+      <img src={Home} alt="Inicio" />
+      <p>Inicio</p>
+
       </NavLink>
 
       <NavLink

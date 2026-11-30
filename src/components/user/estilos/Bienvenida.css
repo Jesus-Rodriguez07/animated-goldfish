@@ -1,5 +1,5 @@
 .banner{
-    padding: 10px;
+    padding: 15px;
     border-top: 5px solid #397754;
     background: linear-gradient(to right, #3A6553 40%, transparent 100%), url("../../../assets/imagenes/RUM.jpg");
     background-size: cover;
@@ -10,13 +10,13 @@
     color: white;
     background-color: #448A65;
     font-size: 15px;
-    padding: 5px;
+    padding: 8px;
     width: 164px;
     border-radius: 10px;
 }
 .banner h1{
     color: white;
-    margin: 0;
+    margin: 10px 0;
     
 }
 .banner p{

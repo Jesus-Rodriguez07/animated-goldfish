@@ -6,10 +6,11 @@ import Bienvenida from "../components/user/Bienvenida.jsx";
 import SeleccionarTrolley from "../components/user/Trolleys.jsx";
 import EstadoServicio from "../components/user/EstadoServicio.jsx";
 import Notificacion from "../components/user/Notificacion.jsx";
+import Mapa from "../components/user/Mapa.jsx";
 
 function Home() {
 
-  const [trolley, setTrolley] = useState(null);
+  const [trolley, setTrolley] = useState(1);
 
   return (
     <main>
@@ -22,7 +23,8 @@ function Home() {
         setTrolley={setTrolley}
       />
 
-      <EstadoServicio />
+      <EstadoServicio trolley={trolley}/>
+      <Mapa trolley={trolley} />
 
       <Notificacion trolley={trolley} />
     </main>

@@ -1,22 +1,48 @@
-import { useState } from "react";
+
 import "../user/estilos/EstadoServicio.css";
 
-function EstadoServicio() {
+function EstadoServicio({ trolley }) {
 
-    const [estado, setEstado] = useState("En servicio");
+    const informacionTrolleys = {
+        1: {
+            estado: "En servicio",
+            llegada: "5 minutos"
+        },
+        2: {
+            estado: "Interrumpido",
+            llegada: "Servicio No Disponible"
+        }
+    };
+
+    const informacion = informacionTrolleys[trolley];
+
+    const claseEstado = !informacion
+        ? "noDisponible"
+        : informacion.estado === "En servicio"
+            ? "activo"
+            : informacion.estado === "Fuera de servicio"
+                ? "interrumpido"
+                : "noDisponible";
 
     return (
-        <section className="estadoServicio">
+        <section className="tarjeta">
 
-            <h3>Estado del servicio</h3>
+            <section className="estadoServicio">
 
-            <div className={`estado ${estado === "En servicio" ? "activo" : estado === "Fuera de servicio" ? "interrumpido" : "noDisponible"}`}>
+                <h3>Estado del servicio</h3>
 
-                <span className="indicador"></span>
+                <div className={`estado ${claseEstado}`}>
+                    <span className="indicador"></span>
+                    <p>{informacion ? informacion.estado : "No disponible"}</p>
+                </div>
 
-                <p>{estado}</p>
+            </section>
 
-            </div>
+            {informacion && (
+                <p className="tiempoLlegada">
+                    Tiempo estimado de llegada: <b> {informacion.llegada}</b>
+                </p>
+            )}
 
         </section>
     );

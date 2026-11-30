@@ -1,0 +1,23 @@
+
+.mapa {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.mapa h2 {
+    margin-bottom: 20px;
+    margin-top: 15px;
+    font-size: 21px;
+    margin-left: 15px;
+}
+
+.mapa-contenedor {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    height: 450px;
+    border-radius: 8px;
+}

@@ -1,0 +1,19 @@
+body{
+    background-color: #F8F8F8;
+}
+.NotificacionesUsuario{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin: 150px 20px 0px 20px;
+    font-size: 30px;
+    flex-direction: column;
+    align-items: center;
+    color: #18583D;
+    font-weight: 500;
+
+}
+.logoNotificaPage{
+    width: 80px;
+
+}

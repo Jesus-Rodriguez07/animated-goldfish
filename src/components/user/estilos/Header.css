@@ -1,37 +1,61 @@
-.logoMiTrolley{
-    width: 90px;
+
+.bienvenida {
+    margin: 0;
+    margin-top: 23px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #3a6755;
+    font-weight: 600;
+    background-color: #3a6755;
+    
 }
-.navegacion{
+.navegacion {
     height: 70px;
-    width: 100;
+    width: 100%;
     background-color: white;
     display: flex;
     justify-content: space-between;
     padding: 0px 10px;
     position: relative;
+    align-items: center;
+    box-sizing: border-box;
 }
-.iMenu{
+.logoMiTrolley {
+    width: 90px;
+}
+
+
+
+.iMenu {
     all: unset;
     cursor: pointer;
+    display: flex;
+    align-items: center;
 }
-.iMenu img{
+
+.iMenu img {
     width: 35px;
 }
-.menuDesplegado{
+
+.menuDesplegado {
     position: absolute;
     top: 100%;
     right: 0;
-
     display: flex;
     flex-direction: column;
     gap: 5px;
-
     width: 220px;
     padding: 15px;
-    background-color: White;
+    background-color: white;
+    z-index: 1000;
 }
-.menuDesplegado button{
+
+.menuDesplegado button {
     all: unset;
     cursor: pointer;
     padding: 10px;
 }
+
+
